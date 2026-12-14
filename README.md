@@ -6,8 +6,6 @@ Physics graduate (EPN, 2026) with research experience in Molecular Biophysics an
 
 My undergraduate thesis focused on intermolecular contact residence times in the 4PDB complex using the First Passage Time framework. From 2023 to 2026, I also worked as a Research Assistant, studying transmission spectra of Hycean exoplanets.
 
-
----
 ---
 
 ### Research Interests
@@ -20,8 +18,6 @@ My undergraduate thesis focused on intermolecular contact residence times in the
 * Molecular Dynamics Simulations
 
 ---
----
-
 
 ### Publications & Research
 
@@ -31,7 +27,6 @@ My undergraduate thesis focused on intermolecular contact residence times in the
 
 > **Jimeno-Ruiz, N., Vanegas-Aguilar, C. X., Barrera-Moreno, E. I., et al. (2026).** *The Development of the Space Sector in Latin America: From National Frameworks to Regional Integration.* 77th International Astronautical Congress (IAC 2026), Antalya, Türkiye. Paper ID: IAC-26,E11,IP,9,x105717.
 
----
 ---
 
 ### Skills
@@ -56,11 +51,10 @@ My undergraduate thesis focused on intermolecular contact residence times in the
 ![Git](https://img.shields.io/badge/Git-F03C2E?style=flat-square&logo=git&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=GoogleColab&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square)
 
 ---
----
 
 ### Hobbies Beyond Science
 ---
 
-🎸 Playing guitar.
-📷 Wildlife and landscape photography.
+🎸 Playing guitar.\
+📷 Wildlife and landscape photography.\
 📚 Reading popular science, fiction, and art.
