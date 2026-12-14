@@ -2,7 +2,7 @@
 
 ---
 
-![Banner_Einstein_Barrera](/Banner_LinkedIn.png)
+![Banner_Einstein_Barrera](https://github.com/Phyisaac/phyisaac/blob/d6ef9d8e19abe5382f995b7c239eb609f5a9f4dc/Banner_GitHub.png)
 
 Physics graduate (EPN, 2026) with research experience in Molecular Biophysics and Exoplanetary Science.
 
