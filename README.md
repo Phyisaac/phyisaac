@@ -23,9 +23,9 @@ My undergraduate thesis focused on intermolecular contact residence times in the
 
 ---
 
-> **Barbier, H., López, E., Robalino, D., Barrera, E., & Mayorga, D. (2026).** *Degeneracies and Model Dependence in JWST Transmission Spectroscopy: A Multi-Framework Analysis of K2-18 b.* Preprints.org, MDPI. [DOI: 10.20944/preprints202607.1533.v1](https://doi.org/10.20944/preprints202607.1533.v1)
+> **Barbier, H.; López, E.; Robalino, D.A.; Barrera, E.I.** *Degeneracies and Model Dependence in JWST Transmission Spectroscopy: A Multi-Framework Analysis of K2-18 b.* Galaxies 2026, 14, 117. [DOI: 10.3390/galaxies14060117](https://doi.org/10.3390/galaxies14060117)
 
-> **Jimeno-Ruiz, N., Vanegas-Aguilar, C. X., Barrera-Moreno, E. I., et al. (2026).** *The Development of the Space Sector in Latin America: From National Frameworks to Regional Integration.* 77th International Astronautical Congress (IAC 2026), Antalya, Türkiye. Paper ID: IAC-26,E11,IP,9,x105717.
+> **Jimeno-Ruiz, N., Vanegas-Aguilar, C. X., Barrera-Moreno, E. I., et al.** *The Development of the Space Sector in Latin America: From National Frameworks to Regional Integration.* 77th International Astronautical Congress (IAC 2026), Antalya, Türkiye. Paper ID: IAC-26,E11,IP,9,x105717.
 
 ---
 
