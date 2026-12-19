@@ -1,6 +1,6 @@
 # <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2RjZ2Jyb2w1YnJ0MjlhMzBhNmxnZ3dqNHJsaDhvN2ZjN3FoaWZ4eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/3gT2CuI4wk51pwxB6z/giphy.gif" width="50"> Hi there, fellow explorer!
 
-![Banner_Einstein_Barrera](https://github.com/Phyisaac/phyisaac/blob/d6ef9d8e19abe5382f995b7c239eb609f5a9f4dc/Banner_GitHub.png)
+![Banner_Einstein_Barrera](https://github.com/Phyisaac/phyisaac/blob/398d1b7dbf1c441801738b5e1cc79ed329474214/Banner_GitHub.png)
 
 Physics graduate (EPN, 2026) with research experience in Molecular Biophysics and Exoplanetary Science.
 
